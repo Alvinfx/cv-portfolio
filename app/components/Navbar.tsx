@@ -58,6 +58,19 @@ export function Navbar() {
 
         <div className="flex items-center gap-3">
           <a
+            href="/Chidozirim_Ahuakagha_Resume.pdf"
+            download
+            className="hidden min-h-10 items-center gap-2 rounded-[6px] border px-4 text-[12px] font-semibold lg:inline-flex"
+            style={{
+              borderColor: darkMode ? "rgba(255,255,255,.24)" : "var(--color-line)",
+              color: darkMode ? "var(--color-paper)" : "var(--color-ink)",
+            }}
+          >
+            Download CV
+            <Icon name="download" size={14} />
+          </a>
+
+          <a
             href="#contact"
             className="hidden min-h-10 items-center gap-2 rounded-[6px] px-4 text-[12px] font-semibold sm:inline-flex"
             style={{
@@ -101,11 +114,20 @@ export function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
-                  className="border-b border-[var(--color-line)] py-3 text-sm font-medium text-[var(--color-ink)] last:border-0"
+                  className="border-b border-[var(--color-line)] py-3 text-sm font-medium text-[var(--color-ink)]"
                 >
                   {link.label}
                 </a>
               ))}
+              <a
+                href="/Chidozirim_Ahuakagha_Resume.pdf"
+                download
+                onClick={() => setMenuOpen(false)}
+                className="flex items-center gap-2 py-3 text-sm font-medium text-[var(--color-ink)]"
+              >
+                Download CV
+                <Icon name="download" size={14} />
+              </a>
             </div>
           </motion.nav>
         )}

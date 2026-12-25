@@ -11,6 +11,7 @@ type IconName =
   | "close"
   | "code"
   | "design"
+  | "download"
   | "external"
   | "github"
   | "linkedin"
@@ -55,6 +56,7 @@ export function Icon({ name, size = 18, ...props }: IconProps) {
     close: <><path d="m6 6 12 12" /><path d="m18 6-12 12" /></>,
     code: <><path d="m8 9-4 3 4 3" /><path d="m16 9 4 3-4 3" /><path d="m14 5-4 14" /></>,
     design: <><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-4-4L4 16v4Z" /><path d="m13.5 6.5 4 4" /></>,
+    download: <><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M5 21h14" /></>,
     external: <><path d="M14 3h7v7" /><path d="m10 14 11-11" /><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5" /></>,
     github: <><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.3-.4 6.8-1.6 6.8-7A5.5 5.5 0 0 0 19.3 4 5.1 5.1 0 0 0 19.2.5S18 0 15 2a13.4 13.4 0 0 0-7 0C5 0 3.8.5 3.8.5A5.1 5.1 0 0 0 3.7 4a5.5 5.5 0 0 0-1.5 3.5c0 5.4 3.5 6.6 6.8 7A4.8 4.8 0 0 0 8 18v4" /><path d="M8 19c-3 .9-3-1.5-4-2" /></>,
     linkedin: <><rect x="4" y="9" width="4" height="11" /><path d="M6 4.5a1.5 1.5 0 1 0 0 .1" /><path d="M12 20V9h4v1.8c.8-1.3 2-2.2 4-2.2v4.2c-2.3 0-4 1.1-4 3.5V20z" /></>,

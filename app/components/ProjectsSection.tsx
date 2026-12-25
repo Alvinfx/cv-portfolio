@@ -20,6 +20,29 @@ function LiveSitePreview({ src, title }: { src: string; title: string }) {
   );
 }
 
+function PromptVaultVisual() {
+  return (
+    <div className="relative flex aspect-[16/10] flex-col justify-between overflow-hidden bg-[#0f1b1a] p-6 text-[var(--color-paper)]">
+      <div className="flex items-center gap-2">
+        <span className="h-2 w-2 rounded-full bg-[var(--color-accent)]" />
+        <span className="text-[11px] font-semibold tracking-[-.01em]">PromptVault</span>
+      </div>
+      <div className="flex flex-wrap gap-2">
+        {["cinematic portrait", "cold email", "product shot", "code review", "landing page"].map((tag) => (
+          <span key={tag} className="rounded-full border border-[rgba(255,255,255,.16)] bg-[rgba(255,255,255,.04)] px-3 py-1.5 text-[10px] text-[rgba(255,255,255,.72)]">
+            {tag}
+          </span>
+        ))}
+      </div>
+      <div className="grid grid-cols-3 gap-2 text-center text-[9px] text-[rgba(255,255,255,.55)] sm:text-[10px]">
+        <div className="rounded-[5px] border border-[rgba(255,255,255,.14)] px-2 py-2">React + TypeScript</div>
+        <div className="rounded-[5px] border border-[rgba(255,255,255,.14)] px-2 py-2">Irys Network</div>
+        <div className="rounded-[5px] border border-[rgba(255,255,255,.14)] px-2 py-2">Wallet Storage</div>
+      </div>
+    </div>
+  );
+}
+
 function EpsilonVisual() {
   return (
     <div className="flex aspect-[16/10] items-center justify-center bg-[#10191b] p-5 text-[var(--color-paper)]">
@@ -49,7 +72,7 @@ const secondaryProjects = [
     description: "A prompt management application built with React and TypeScript, with Irys Network integration for wallet-based prompt storage.",
     href: "/work/promptvault",
     live: "https://promptvault-ai.vercel.app",
-    preview: "https://promptvault-ai.vercel.app",
+    visual: "promptvault" as const,
   },
   {
     title: "ChainPulse",
@@ -158,8 +181,8 @@ export function ProjectsSection() {
               transition={{ delay: index * 0.04 }}
               className="project-card overflow-hidden rounded-[10px] border border-[var(--color-line)] bg-[var(--color-surface)]"
             >
-              {project.preview ? (
-                <LiveSitePreview src={project.preview} title={project.title + " live preview"} />
+              {project.visual === "promptvault" ? (
+                <PromptVaultVisual />
               ) : (
                 <div className="relative aspect-[16/10] overflow-hidden border-b border-[var(--color-line)] bg-[var(--color-paper)]">
                   <Image

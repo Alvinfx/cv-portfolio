@@ -1,9 +1,9 @@
 const groups = [
   { title: "Design", tools: ["Figma", "Canva"] },
-  { title: "Development", tools: ["Python", "TypeScript", "React", "FastAPI", "Git"] },
+  { title: "Development", tools: ["Python", "TypeScript", "React", "Next.js", "FastAPI", "Git"] },
   { title: "Automation", tools: ["n8n", "APIs", "Webhooks"] },
   { title: "AI", tools: ["LLM integrations", "LangGraph", "AI evaluation workflows"] },
-  { title: "Data", tools: ["SQLite"] },
+  { title: "Data", tools: ["Supabase", "PostgreSQL", "SQLite"] },
 ];
 
 export function ToolsSection() {

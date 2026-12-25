@@ -33,10 +33,16 @@ export function ContactSection() {
               <p className="mt-3 max-w-[720px] text-[14px] leading-[1.75] text-[rgba(255,255,255,.62)]">
                 If you have a product that needs to be designed or built, or a business process that involves too much repetitive manual work, feel free to reach out.
               </p>
-              <a href="mailto:chidozirim.ca@gmail.com" className="button-accent mt-8">
-                Get in Touch
-                <Icon name="arrow-right" size={15} />
-              </a>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="mailto:chidozirim.ca@gmail.com" className="button-accent">
+                  Get in Touch
+                  <Icon name="arrow-right" size={15} />
+                </a>
+                <a href="/Chidozirim_Ahuakagha_Resume.pdf" download className="button-ghost-dark">
+                  Download CV
+                  <Icon name="download" size={14} />
+                </a>
+              </div>
             </div>
 
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
