@@ -62,7 +62,7 @@ export function ContactSection() {
         <footer className="flex flex-col justify-between gap-5 py-8 sm:flex-row sm:items-center">
           <div>
             <p className="text-[12px] font-semibold">Chidozirim Ahuakagha</p>
-            <p className="mt-1 text-[10px] text-[var(--color-muted)]">Product Designer &amp; AI Automation Developer</p>
+            <p className="mt-1 text-[10px] text-[var(--color-muted)]">Product Designer, Full-Stack Developer &amp; AI Automation Developer</p>
           </div>
           <nav className="flex flex-wrap gap-5 text-[11px] text-[var(--color-muted)]" aria-label="Footer navigation">
             <a href="#projects" className="hover:text-[var(--color-ink)]">Work</a>

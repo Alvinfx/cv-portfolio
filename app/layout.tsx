@@ -4,7 +4,7 @@ import { ScrollToTop } from "./components/ScrollToTop";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Chidozirim Ahuakagha | Product Designer & AI Automation Developer",
+  title: "Chidozirim Ahuakagha | Product Designer, Full-Stack Developer & AI Automation Developer",
   description:
     "Portfolio of Chidozirim Ahuakagha, a product designer and developer working across digital products, full-stack development, AI systems, and workflow automation.",
 };

@@ -9,7 +9,7 @@ export const cvData: CVSection[] = [
   {
     id: "summary",
     title: "Professional Summary",
-    content: "Product Designer and AI Automation Developer working across product design, software development, AI development, and workflow automation. Chidozirim's background began in graphic design, expanded into product and UI/UX design, then into development and automation. He also has verified supporting experience in AI data evaluation, Web3 research, crypto and forex market analysis, visual design, and content production.",
+    content: "Product Designer, Full-Stack Developer, and AI Automation Developer working across product design, software development, and workflow automation. Chidozirim's background began in graphic design, expanded into product and UI/UX design, then into development and automation. He also has experience in AI data evaluation, Web3 research, crypto and forex market analysis, visual design, and content production.",
     category: "summary",
   },
   {
@@ -172,7 +172,7 @@ export const cvData: CVSection[] = [
 
 export const contactInfo = {
   name: "Chidozirim Ahuakagha",
-  title: "Product Designer & AI Automation Developer",
+  title: "Product Designer, Full-Stack Developer & AI Automation Developer",
   email: "chidozirim.ca@gmail.com",
   location: "Abuja, Nigeria",
   github: "https://github.com/Alvinfx",

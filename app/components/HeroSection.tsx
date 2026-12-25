@@ -16,10 +16,10 @@ export function HeroSection() {
           <p className="mb-5 text-[11px] font-semibold uppercase tracking-[.11em] text-[var(--color-accent-on-dark)]">
             Product Design · Development · Automation
           </p>
-          <h1 className="max-w-[650px] text-[clamp(48px,6vw,78px)] font-semibold leading-[.98] tracking-[-.045em]">
-            Product Designer &amp;
+          <h1 className="max-w-[760px] text-[clamp(34px,4.4vw,54px)] font-semibold leading-[1.08] tracking-[-.03em]">
+            Product Designer, Full-Stack Developer
             <br />
-            AI Automation Developer
+            &amp; AI Automation Developer
           </h1>
           <p className="mt-7 max-w-[620px] text-[17px] leading-relaxed text-[rgba(255,255,255,.68)] md:text-[18px]">
             I design digital products, build software, and develop automation systems for real business workflows.
