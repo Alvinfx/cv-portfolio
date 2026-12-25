@@ -21,7 +21,7 @@ export default function PromptVaultPage() {
       ]}
       actions={
         <>
-          <a href="https://promptvault-ai.vercel.app" target="_blank" rel="noopener noreferrer" className="button-accent">View Live Site <Icon name="external" size={15} /></a>
+          <a href="https://promptcentral-ai.vercel.app" target="_blank" rel="noopener noreferrer" className="button-accent">View Live Site <Icon name="external" size={15} /></a>
           <a href="https://github.com/Alvinfx/PromptVault" target="_blank" rel="noopener noreferrer" className="button-ghost-dark">GitHub <Icon name="github" size={15} /></a>
         </>
       }
@@ -35,7 +35,7 @@ export default function PromptVaultPage() {
           </div>
           <div className="overflow-hidden rounded-[10px] border border-[var(--color-line)] bg-[var(--color-paper)]">
             <div className="site-preview-frame h-[440px]">
-              <iframe src="https://promptvault-ai.vercel.app" title="PromptVault live application" loading="lazy" tabIndex={-1} />
+              <iframe src="https://promptcentral-ai.vercel.app" title="PromptVault live application" loading="lazy" tabIndex={-1} />
             </div>
           </div>
         </div>

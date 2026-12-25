@@ -92,7 +92,7 @@ const secondaryProjects = [
     category: "Software Development · Web3",
     description: "A prompt management application built with React and TypeScript, with Irys Network integration for wallet-based prompt storage.",
     href: "/work/promptvault",
-    live: "https://promptvault-ai.vercel.app",
+    live: "https://promptcentral-ai.vercel.app",
     visual: "promptvault" as const,
   },
   {
@@ -146,12 +146,12 @@ export function ProjectsSection() {
                   <span className="rounded-full bg-[var(--color-accent)] px-3 py-1 text-[10px] font-semibold text-[var(--color-on-accent)]">Live</span>
                 </div>
                 <h3 className="mt-6 text-[34px] font-semibold tracking-[-.035em] md:text-[42px]">Ace One Autos Ltd</h3>
-                <p className="mt-2 text-[12px] text-[rgba(255,255,255,.5)]">Product Design · Full-Stack Development · Deployment</p>
+                <p className="mt-2 text-[12px] text-[rgba(255,255,255,.5)]">Product Design · Full-Stack Development · Automation · Deployment</p>
                 <p className="mt-5 max-w-[560px] text-[15px] leading-relaxed text-[rgba(255,255,255,.68)]">
-                  A complete website redesign and development project for a UK automotive business.
+                  An end-to-end project for a UK automotive business: UI/UX design, full-stack web development, and workflow automation layered on top.
                 </p>
                 <p className="mt-3 max-w-[580px] text-[13px] leading-relaxed text-[rgba(255,255,255,.52)]">
-                  I handled the project from UI/UX design through frontend and backend development, then deployed the finished website to production.
+                  I handled the project from UI/UX design through frontend and backend development, deployed the finished website to production, then added automated enquiry routing and an inbound call-handling assistant on top of it.
                 </p>
               </div>
               <div className="mt-8 flex flex-wrap gap-3">
