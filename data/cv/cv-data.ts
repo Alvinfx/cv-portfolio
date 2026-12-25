@@ -67,6 +67,12 @@ export const cvData: CVSection[] = [
     category: "projects",
   },
   {
+    id: "exp-fullstack",
+    title: "Full-Stack Developer, Product Designer & Automation Developer",
+    content: "2023 - Present | Remote | Freelance. Designs, builds, and deploys complete digital products for clients and personal projects: UI/UX design, frontend and backend development, production deployment, and automation built on top once the product is live. Main project: Ace One Autos Ltd, a live UK automotive business site taken from interface design through full-stack development, deployment, and an automation layer that handles enquiry and booking routing plus inbound calls. Also built Epsilon AI, a personal automation system that coordinates specialised agents using Python, FastAPI, LangGraph, and n8n, and an AI Real Estate Assistant, a voice and chat automation system on n8n, Supabase, and Vapi, built from a 14-stage roadmap.",
+    category: "experience",
+  },
+  {
     id: "exp-ai-annotator",
     title: "AI Data Annotator & Evaluator",
     content: "2023 - Present | Remote | Freelance. Evaluate and annotate AI-generated outputs across text, image, code, and audio/video modalities. Conduct prompt evaluation and response quality assessment for large language models as part of RLHF workflows. Perform image and visual task annotation including object detection, segmentation, and scene description. Apply structured evaluation rubrics to rate model outputs and maintain quality standards.",
@@ -81,13 +87,13 @@ export const cvData: CVSection[] = [
   {
     id: "exp-analyst",
     title: "Market Analyst - TradeStellar",
-    content: "2019 - 2026 | Remote. Analyze crypto, forex, and NFT markets to support trading strategy and decision-making. Track price action, macro trends, and on-chain signals for market intelligence. Develop and refine multi-market trading strategies.",
+    content: "2019 - 2026 | Remote. Analyzes crypto, forex, and NFT markets to guide trading decisions. Tracks price action, macro trends, and on-chain signals. Builds and refines trading strategies across multiple markets.",
     category: "experience",
   },
   {
     id: "exp-bd",
     title: "Business Development Specialist - IRYS Network",
-    content: "2025 | Remote | Voluntary. Researched and evaluated Web3 projects for potential datachain integration opportunities. Produced ecosystem research reports and published content highlighting blockchain infrastructure synergies. Engaged with project teams to identify improvement opportunities and integration pathways.",
+    content: "2025 | Remote | Voluntary. Researched and evaluated Web3 projects as candidates for datachain integration. Wrote research reports and talked with project teams about how an integration could work.",
     category: "experience",
   },
   {
