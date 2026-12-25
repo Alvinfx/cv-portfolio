@@ -25,6 +25,12 @@ export const cvData: CVSection[] = [
     category: "projects",
   },
   {
+    id: "project-ai-real-estate-assistant",
+    title: "AI Real Estate Assistant",
+    content: "AI Real Estate Assistant is a voice-and-chat automation assistant for real estate workflows, built from a 14-stage sequential roadmap. Role: AI Development, Automation Architecture. Status: In development. Verified technology includes n8n, Supabase with pgvector, the WhatsApp Cloud API, and Vapi for voice. It handles enquiries over voice and WhatsApp, backed by a vector-searchable database for matching listings and context. The build follows strict sequential stage-gating, with each stage tested before the next begins. It serves as a portfolio anchor for AI automation work.",
+    category: "projects",
+  },
+  {
     id: "project-promptvault",
     title: "PromptVault",
     content: "PromptVault is a live prompt management application built with React and TypeScript, with Irys Network integration for wallet-based prompt storage. Role: Development. Category: Software Development, Web3. Status: Live. It combines prompt management, blockchain integration, and modern frontend architecture. Live site: https://promptvault-ai.vercel.app. GitHub: https://github.com/Alvinfx/PromptVault.",

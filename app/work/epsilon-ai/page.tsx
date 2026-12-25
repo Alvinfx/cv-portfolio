@@ -33,9 +33,9 @@ export default function EpsilonAIPage() {
           <div className="rounded-[10px] bg-[var(--color-dark)] p-6 text-[var(--color-paper)] md:p-8">
             <div className="grid grid-cols-[1fr_auto_1fr_auto_1fr] items-center gap-2 text-center text-[10px] md:text-[12px]">
               <div className="rounded-[6px] border border-[rgba(255,255,255,.14)] p-4">User / Input</div>
-              <span className="text-[var(--color-accent)]">→</span>
-              <div className="rounded-[6px] border border-[var(--color-accent)] bg-[rgba(86,214,207,.08)] p-4 font-semibold">Manager</div>
-              <span className="text-[var(--color-accent)]">→</span>
+              <span className="text-[var(--color-accent-on-dark)]">→</span>
+              <div className="rounded-[6px] border border-[var(--color-accent-on-dark)] bg-[rgba(157,184,216,.1)] p-4 font-semibold">Manager</div>
+              <span className="text-[var(--color-accent-on-dark)]">→</span>
               <div className="rounded-[6px] border border-[rgba(255,255,255,.14)] p-4">Specialised Agents</div>
             </div>
             <div className="mx-auto my-5 h-8 w-px bg-[rgba(255,255,255,.18)]" />

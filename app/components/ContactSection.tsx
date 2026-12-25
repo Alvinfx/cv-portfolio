@@ -23,7 +23,7 @@ export function ContactSection() {
         >
           <div className="grid gap-8 p-7 md:p-10 lg:grid-cols-[1.2fr_.8fr] lg:p-12">
             <div>
-              <p className="text-[10px] font-semibold uppercase tracking-[.1em] text-[var(--color-accent)]">Let&apos;s build something useful</p>
+              <p className="text-[10px] font-semibold uppercase tracking-[.1em] text-[var(--color-accent-on-dark)]">Let&apos;s build something useful</p>
               <h2 className="mt-4 max-w-[720px] text-[clamp(36px,5vw,58px)] font-semibold leading-[1.02] tracking-[-.04em]">
                 Have something you want to build or automate?
               </h2>
@@ -48,7 +48,7 @@ export function ContactSection() {
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
               {links.map((item) => (
                 <a key={item.label} href={item.href} target={item.href.startsWith("http") ? "_blank" : undefined} rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined} className="group flex items-start gap-3 border-b border-[rgba(255,255,255,.1)] pb-4 last:border-0">
-                  <Icon name={item.icon} size={17} className="mt-0.5 shrink-0 text-[var(--color-accent)]" />
+                  <Icon name={item.icon} size={17} className="mt-0.5 shrink-0 text-[var(--color-accent-on-dark)]" />
                   <div className="min-w-0">
                     <p className="text-[10px] uppercase tracking-[.08em] text-[rgba(255,255,255,.38)]">{item.label}</p>
                     <p className="mt-1 break-all text-[12px] font-medium text-[var(--color-paper)] group-hover:underline">{item.value}</p>
