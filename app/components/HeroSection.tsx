@@ -13,7 +13,7 @@ export function HeroSection() {
           transition={{ duration: 0.45, ease: "easeOut" }}
           className="relative z-10"
         >
-          <p className="mb-5 text-[11px] font-semibold uppercase tracking-[.11em] text-[var(--color-accent)]">
+          <p className="mb-5 text-[11px] font-semibold uppercase tracking-[.11em] text-[var(--color-accent-on-dark)]">
             Product Design · Development · Automation
           </p>
           <h1 className="max-w-[650px] text-[clamp(48px,6vw,78px)] font-semibold leading-[.98] tracking-[-.045em]">
@@ -41,7 +41,7 @@ export function HeroSection() {
               Abuja, Nigeria
             </span>
             <span className="flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-accent)]" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-accent-on-dark)]" />
               Open to remote product, development, and automation work
             </span>
           </div>
@@ -72,7 +72,7 @@ export function HeroSection() {
           </div>
 
           <div className="absolute bottom-0 left-0 max-w-[250px] rounded-[10px] border border-[rgba(255,255,255,.14)] bg-[#172326] p-4 shadow-[0_18px_40px_rgba(0,0,0,.26)] sm:-left-5">
-            <p className="text-[10px] font-semibold uppercase tracking-[.1em] text-[var(--color-accent)]">Project scope</p>
+            <p className="text-[10px] font-semibold uppercase tracking-[.1em] text-[var(--color-accent-on-dark)]">Project scope</p>
             <div className="mt-3 grid grid-cols-2 gap-2 text-[11px] text-[rgba(255,255,255,.72)]">
               <span>Product design</span>
               <span>Frontend</span>
@@ -85,7 +85,7 @@ export function HeroSection() {
             href="https://aceoneautosltd.co.uk"
             target="_blank"
             rel="noopener noreferrer"
-            className="absolute bottom-3 right-0 flex items-center gap-2 rounded-full bg-[var(--color-accent)] px-4 py-2 text-[11px] font-semibold text-[var(--color-dark)] sm:-right-3"
+            className="absolute bottom-3 right-0 flex items-center gap-2 rounded-full bg-[var(--color-accent)] px-4 py-2 text-[11px] font-semibold text-[var(--color-on-accent)] sm:-right-3"
           >
             Ace One Autos · Live
             <Icon name="external" size={13} />

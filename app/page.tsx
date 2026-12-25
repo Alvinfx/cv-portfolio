@@ -11,7 +11,7 @@ import { ToolsSection } from "./components/ToolsSection";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[var(--color-canvas)] text-[var(--color-ink)]">
+    <div className="blueprint-grid min-h-screen text-[var(--color-ink)]">
       <Navbar />
       <main>
         <HeroSection />

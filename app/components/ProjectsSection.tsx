@@ -24,7 +24,7 @@ function PromptVaultVisual() {
   return (
     <div className="relative flex aspect-[16/10] flex-col justify-between overflow-hidden bg-[#0f1b1a] p-6 text-[var(--color-paper)]">
       <div className="flex items-center gap-2">
-        <span className="h-2 w-2 rounded-full bg-[var(--color-accent)]" />
+        <span className="h-2 w-2 rounded-full bg-[var(--color-accent-on-dark)]" />
         <span className="text-[11px] font-semibold tracking-[-.01em]">PromptVault</span>
       </div>
       <div className="flex flex-wrap gap-2">
@@ -43,15 +43,36 @@ function PromptVaultVisual() {
   );
 }
 
+function RealEstateAssistantVisual() {
+  return (
+    <div className="relative flex aspect-[16/10] flex-col justify-between overflow-hidden bg-[#0f1b1a] p-6 text-[var(--color-paper)]">
+      <div className="flex items-center gap-2">
+        <span className="h-2 w-2 rounded-full bg-[var(--color-accent-on-dark)]" />
+        <span className="text-[11px] font-semibold tracking-[-.01em]">AI Real Estate Assistant</span>
+      </div>
+      <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 text-center text-[9px] sm:text-[10px]">
+        <div className="rounded-[5px] border border-[rgba(255,255,255,.16)] bg-[rgba(255,255,255,.04)] px-2 py-3">Voice / Chat</div>
+        <span className="text-[var(--color-accent-on-dark)]">→</span>
+        <div className="rounded-[5px] border border-[var(--color-accent-on-dark)] bg-[rgba(157,184,216,.1)] px-2 py-3 font-semibold">Vapi Agent</div>
+      </div>
+      <div className="grid grid-cols-3 gap-2 text-center text-[9px] text-[rgba(255,255,255,.55)] sm:text-[10px]">
+        <div className="rounded-[5px] border border-[rgba(255,255,255,.14)] px-2 py-2">n8n</div>
+        <div className="rounded-[5px] border border-[rgba(255,255,255,.14)] px-2 py-2">Supabase</div>
+        <div className="rounded-[5px] border border-[rgba(255,255,255,.14)] px-2 py-2">14-Stage Roadmap</div>
+      </div>
+    </div>
+  );
+}
+
 function EpsilonVisual() {
   return (
     <div className="flex aspect-[16/10] items-center justify-center bg-[#10191b] p-5 text-[var(--color-paper)]">
       <div className="w-full max-w-[540px]">
         <div className="grid grid-cols-[1fr_auto_1fr_auto_1fr] items-center gap-2 text-center text-[9px] sm:text-[10px]">
           <div className="rounded-[5px] border border-[rgba(255,255,255,.16)] bg-[rgba(255,255,255,.04)] px-2 py-3">User / Input</div>
-          <span className="text-[var(--color-accent)]">→</span>
-          <div className="rounded-[5px] border border-[var(--color-accent)] bg-[rgba(86,214,207,.08)] px-2 py-3 font-semibold">Manager</div>
-          <span className="text-[var(--color-accent)]">→</span>
+          <span className="text-[var(--color-accent-on-dark)]">→</span>
+          <div className="rounded-[5px] border border-[var(--color-accent-on-dark)] bg-[rgba(157,184,216,.1)] px-2 py-3 font-semibold">Manager</div>
+          <span className="text-[var(--color-accent-on-dark)]">→</span>
           <div className="rounded-[5px] border border-[rgba(255,255,255,.16)] bg-[rgba(255,255,255,.04)] px-2 py-3">Agents</div>
         </div>
         <div className="mx-auto my-3 h-5 w-px bg-[rgba(255,255,255,.2)]" />
@@ -73,6 +94,13 @@ const secondaryProjects = [
     href: "/work/promptvault",
     live: "https://promptvault-ai.vercel.app",
     visual: "promptvault" as const,
+  },
+  {
+    title: "AI Real Estate Assistant",
+    category: "AI Development · Workflow Automation",
+    description: "A voice-and-chat automation assistant for real estate workflows, built on n8n, Supabase, and Vapi from a 14-stage roadmap.",
+    href: "/work/ai-real-estate-assistant",
+    visual: "realestate" as const,
   },
   {
     title: "ChainPulse",
@@ -114,8 +142,8 @@ export function ProjectsSection() {
             <div className="flex flex-col justify-between p-7 md:p-9">
               <div>
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-full border border-[rgba(86,214,207,.28)] bg-[rgba(86,214,207,.08)] px-3 py-1 text-[10px] font-semibold uppercase tracking-[.08em] text-[var(--color-accent)]">Featured Project</span>
-                  <span className="rounded-full bg-[var(--color-accent)] px-3 py-1 text-[10px] font-semibold text-[var(--color-dark)]">Live</span>
+                  <span className="rounded-full border border-[rgba(157,184,216,.3)] bg-[rgba(157,184,216,.1)] px-3 py-1 text-[10px] font-semibold uppercase tracking-[.08em] text-[var(--color-accent-on-dark)]">Featured Project</span>
+                  <span className="rounded-full bg-[var(--color-accent)] px-3 py-1 text-[10px] font-semibold text-[var(--color-on-accent)]">Live</span>
                 </div>
                 <h3 className="mt-6 text-[34px] font-semibold tracking-[-.035em] md:text-[42px]">Ace One Autos Ltd</h3>
                 <p className="mt-2 text-[12px] text-[rgba(255,255,255,.5)]">Product Design · Full-Stack Development · Deployment</p>
@@ -183,6 +211,8 @@ export function ProjectsSection() {
             >
               {project.visual === "promptvault" ? (
                 <PromptVaultVisual />
+              ) : project.visual === "realestate" ? (
+                <RealEstateAssistantVisual />
               ) : (
                 <div className="relative aspect-[16/10] overflow-hidden border-b border-[var(--color-line)] bg-[var(--color-paper)]">
                   <Image

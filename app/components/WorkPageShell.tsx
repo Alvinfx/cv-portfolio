@@ -23,7 +23,7 @@ export function WorkPageShell({ eyebrow, title, description, meta, actions, chil
       <main>
         <section className="bg-[var(--color-dark)] py-16 text-[var(--color-paper)] md:py-20">
           <div className="site-container">
-            <p className="text-[10px] font-semibold uppercase tracking-[.1em] text-[var(--color-accent)]">{eyebrow}</p>
+            <p className="text-[10px] font-semibold uppercase tracking-[.1em] text-[var(--color-accent-on-dark)]">{eyebrow}</p>
             <h1 className="mt-4 max-w-[920px] text-[clamp(44px,6vw,76px)] font-semibold leading-[.98] tracking-[-.045em]">{title}</h1>
             <p className="mt-6 max-w-[760px] text-[16px] leading-[1.7] text-[rgba(255,255,255,.65)]">{description}</p>
             {actions && <div className="mt-8 flex flex-wrap gap-3">{actions}</div>}

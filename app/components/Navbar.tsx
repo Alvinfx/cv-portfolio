@@ -28,7 +28,7 @@ export function Navbar() {
     <header
       className="fixed inset-x-0 top-0 z-50 border-b transition-all duration-200"
       style={{
-        background: scrolled ? "rgba(247,248,245,.94)" : "rgba(13,22,24,.84)",
+        background: scrolled ? "rgba(246,245,242,.94)" : "rgba(19,35,58,.88)",
         borderColor: scrolled ? "var(--color-line)" : "rgba(255,255,255,.08)",
         backdropFilter: "blur(12px)",
       }}
