@@ -103,13 +103,6 @@ const secondaryProjects = [
     visual: "realestate" as const,
   },
   {
-    title: "Channowl",
-    category: "Product Design · Software Development",
-    description: "A live TV streaming app with a Fire Stick-style channel grid, loading channels from an M3U playlist. Live on web (mobile and desktop) and as a Windows app, with a native phone app and TV support planned next.",
-    href: "/work/channowl",
-    image: "/channowl/sports-grid.jpg",
-  },
-  {
     title: "ChainPulse",
     category: "Product Design · Design Systems",
     description: "A multi-chain crypto portfolio and on-chain activity tracking product.",
@@ -174,6 +167,41 @@ export function ProjectsSection() {
             </div>
             <div className="border-t border-[rgba(255,255,255,.1)] lg:border-l lg:border-t-0">
               <LiveSitePreview src="https://aceoneautosltd.co.uk/" title="Ace One Autos live website" />
+            </div>
+          </div>
+        </motion.article>
+
+        <motion.article
+          initial={{ opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="mt-5 overflow-hidden rounded-[10px] border border-[var(--color-line)] bg-[var(--color-surface)]"
+        >
+          <div className="grid lg:grid-cols-[0.95fr_1.05fr]">
+            <div className="p-7 md:p-8">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="tag">Product Design · Software Development</span>
+                <span className="rounded-full bg-[var(--color-accent)] px-3 py-1 text-[10px] font-semibold text-[var(--color-on-accent)]">Live</span>
+              </div>
+              <h3 className="mt-5 text-[30px] font-semibold tracking-[-.03em]">Channowl</h3>
+              <p className="mt-4 max-w-[560px] text-[14px] leading-relaxed text-[var(--color-ink-2)]">
+                A live TV streaming app with a Fire Stick-style channel grid, loading channels from an M3U playlist, with Sports, Movies, News, and Favorites tabs.
+              </p>
+              <p className="mt-4 text-[12px] text-[var(--color-muted)]">Live on web (mobile and desktop) and as a Windows app, with a native phone app and TV support planned next.</p>
+              <Link href="/work/channowl" className="link-arrow mt-7">
+                View Project
+                <Icon name="arrow-right" size={14} />
+              </Link>
+            </div>
+            <div className="relative border-t border-[var(--color-line)] lg:border-l lg:border-t-0">
+              <Image
+                src="/channowl/sports-grid.jpg"
+                alt="Channowl live app, Sports tab channel grid"
+                width={1280}
+                height={800}
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="h-full w-full object-cover object-top"
+              />
             </div>
           </div>
         </motion.article>
