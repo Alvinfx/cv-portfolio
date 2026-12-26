@@ -3,7 +3,21 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import ReactMarkdown from "react-markdown";
 import { Icon } from "./Icon";
+
+const markdownComponents = {
+  p: ({ children }: { children?: React.ReactNode }) => <p className="mb-2 last:mb-0">{children}</p>,
+  ul: ({ children }: { children?: React.ReactNode }) => <ul className="mb-2 list-disc space-y-1 pl-4 last:mb-0">{children}</ul>,
+  ol: ({ children }: { children?: React.ReactNode }) => <ol className="mb-2 list-decimal space-y-1 pl-4 last:mb-0">{children}</ol>,
+  li: ({ children }: { children?: React.ReactNode }) => <li className="pl-0.5">{children}</li>,
+  strong: ({ children }: { children?: React.ReactNode }) => <strong className="font-semibold text-[var(--color-ink)]">{children}</strong>,
+  a: ({ href, children }: { href?: string; children?: React.ReactNode }) => (
+    <a href={href} target="_blank" rel="noopener noreferrer" className="underline decoration-[var(--color-line)] underline-offset-2 hover:text-[var(--color-ink)]">
+      {children}
+    </a>
+  ),
+};
 
 interface Source { id: string; title: string; href: string; }
 interface Message { id: string; role: "user" | "assistant"; content: string; sources?: Source[]; }
@@ -102,7 +116,11 @@ export function FloatingChat() {
                   <div key={message.id} className={"flex " + (message.role === "user" ? "justify-end" : "justify-start")}>
                     <div className="max-w-[88%]">
                       <div className={"rounded-[11px] px-3.5 py-3 text-[13px] leading-relaxed " + (message.role === "user" ? "bg-[var(--color-dark)] text-[var(--color-paper)]" : "border border-[var(--color-line)] bg-[var(--color-paper)] text-[var(--color-ink-2)]")}>
-                        {message.content}
+                        {message.role === "assistant" ? (
+                          <ReactMarkdown components={markdownComponents}>{message.content}</ReactMarkdown>
+                        ) : (
+                          message.content
+                        )}
                       </div>
                       {message.role === "assistant" && message.sources && message.sources.length > 0 && (
                         <div className="mt-2 flex flex-wrap gap-1.5">
