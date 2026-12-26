@@ -103,6 +103,13 @@ const secondaryProjects = [
     visual: "realestate" as const,
   },
   {
+    title: "Channowl",
+    category: "Product Design · Software Development",
+    description: "A live TV streaming app with a Fire Stick-style channel grid, loading channels from an M3U playlist. Live on web (mobile and desktop) and as a Windows app, with a native phone app and TV support planned next.",
+    href: "/work/channowl",
+    image: "/channowl/sports-grid.jpg",
+  },
+  {
     title: "ChainPulse",
     category: "Product Design · Design Systems",
     description: "A multi-chain crypto portfolio and on-chain activity tracking product.",

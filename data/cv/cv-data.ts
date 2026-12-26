@@ -25,6 +25,12 @@ export const cvData: CVSection[] = [
     category: "projects",
   },
   {
+    id: "project-channowl",
+    title: "Channowl",
+    content: "Channowl is a live TV streaming app with a Fire Stick-style channel grid, loading channels from an M3U playlist, with Sports, Movies, News, and Favorites tabs. Role: Product Designer & Developer. Status: Live, web and Windows app. It is live on web (mobile and desktop browsers) and as a Windows app; a native phone app, tablet support, and a Fire Stick-style TV experience are planned next. The name comes from Channel Owl, with an owl-eye mark as the brand identity. Built with Expo, React Native, and Next.js. The live link is kept private for now and is not shared publicly.",
+    category: "projects",
+  },
+  {
     id: "project-ai-real-estate-assistant",
     title: "AI Real Estate Assistant",
     content: "AI Real Estate Assistant is a voice-and-chat automation assistant for real estate workflows, built from a 14-stage sequential roadmap. Role: AI Development, Automation Architecture. Status: In development. Verified technology includes n8n, Supabase with pgvector, the WhatsApp Cloud API, and Vapi for voice. It handles enquiries over voice and WhatsApp, backed by a vector-searchable database for matching listings and context. The build follows strict sequential stage-gating, with each stage tested before the next begins. It serves as a portfolio anchor for AI automation work.",
