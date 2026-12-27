@@ -10,8 +10,10 @@ interface Message {
 
 function sectionHref(id: string) {
   if (id === "project-ace-one-autos") return "/work/ace-one-autos";
+  if (id === "project-channowl") return "/work/channowl";
   if (id === "project-epsilon-ai") return "/work/epsilon-ai";
-  if (id === "project-promptvault") return "/work/promptvault";
+  if (id === "project-ai-real-estate-assistant") return "/work/ai-real-estate-assistant";
+  if (id === "project-promptvault") return "/work/promptvicinity";
   if (id === "project-chainpulse") return "/work/chainpulse";
   if (id === "project-carlink") return "/work/carlink";
   if (id.startsWith("project-")) return "/#projects";

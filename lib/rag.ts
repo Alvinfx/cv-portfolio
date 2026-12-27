@@ -85,9 +85,13 @@ const keywordMap: Record<string, string[]> = {
   "user research": ["skills-product-design", "project-chainpulse", "project-carlink", "exp-ux"],
   "marketplace": ["project-carlink", "skills-product-design"],
 
-  // PromptVault
+  // PromptVicinity (formerly PromptVault / PromptCentral)
+  "promptvicinity": ["project-promptvault"],
+  "prompt vicinity": ["project-promptvault"],
   "promptvault": ["project-promptvault"],
   "prompt vault": ["project-promptvault"],
+  "promptcentral": ["project-promptvault"],
+  "prompt central": ["project-promptvault"],
   "irys": ["project-promptvault", "exp-bd", "skills-research"],
 
   // ChainPulse

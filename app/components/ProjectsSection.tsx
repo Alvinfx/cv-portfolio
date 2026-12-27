@@ -20,12 +20,12 @@ function LiveSitePreview({ src, title }: { src: string; title: string }) {
   );
 }
 
-function PromptVaultVisual() {
+function PromptVicinityVisual() {
   return (
     <div className="relative flex aspect-[16/10] flex-col justify-between overflow-hidden bg-[#0f1b1a] p-6 text-[var(--color-paper)]">
       <div className="flex items-center gap-2">
         <span className="h-2 w-2 rounded-full bg-[var(--color-accent-on-dark)]" />
-        <span className="text-[11px] font-semibold tracking-[-.01em]">PromptVault</span>
+        <span className="text-[11px] font-semibold tracking-[-.01em]">PromptVicinity</span>
       </div>
       <div className="flex flex-wrap gap-2">
         {["cinematic portrait", "cold email", "product shot", "code review", "landing page"].map((tag) => (
@@ -88,11 +88,11 @@ function EpsilonVisual() {
 
 const secondaryProjects = [
   {
-    title: "PromptVault",
+    title: "PromptVicinity",
     category: "Software Development · Web3",
     description: "A prompt management application built with React and TypeScript, with Irys Network integration for wallet-based prompt storage.",
-    href: "/work/promptvault",
-    live: "https://promptcentral-ai.vercel.app",
+    href: "/work/promptvicinity",
+    live: "https://promptvicinity.vercel.app",
     visual: "promptvault" as const,
   },
   {
@@ -245,7 +245,7 @@ export function ProjectsSection() {
               className="project-card overflow-hidden rounded-[10px] border border-[var(--color-line)] bg-[var(--color-surface)]"
             >
               {project.visual === "promptvault" ? (
-                <PromptVaultVisual />
+                <PromptVicinityVisual />
               ) : project.visual === "realestate" ? (
                 <RealEstateAssistantVisual />
               ) : (

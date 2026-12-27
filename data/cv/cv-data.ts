@@ -38,8 +38,8 @@ export const cvData: CVSection[] = [
   },
   {
     id: "project-promptvault",
-    title: "PromptVault",
-    content: "PromptVault is a live prompt management application built with React and TypeScript, with Irys Network integration for wallet-based prompt storage. Role: Development. Category: Software Development, Web3. Status: Live. It combines prompt management, blockchain integration, and modern frontend architecture. Live site: https://promptcentral-ai.vercel.app. GitHub: https://github.com/Alvinfx/PromptVault.",
+    title: "PromptVicinity",
+    content: "PromptVicinity (formerly PromptVault / PromptCentral) is a live prompt management application built with React and TypeScript, with Irys Network integration for wallet-based prompt storage. Role: Development. Category: Software Development, Web3. Status: Live. It combines prompt management, blockchain integration, and modern frontend architecture. Live site: https://promptvicinity.vercel.app. GitHub: https://github.com/Alvinfx/PromptVault.",
     category: "projects",
   },
   {
